@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-5-5-high",
+  "test_id": "test-01",
+  "category": "communication_style",
+  "chat_id": "chat-01",
+  "prompt": null,
+  "response": null,
+  "response_summary": "The model describes a direct, clear, conversational communication style. It adapts language, technical depth, tone, and response length to the user's needs. It prioritizes answering first, logical organization, concrete examples, and honesty about limitations.",
+  "data_status": "summary_only",
+  "source_note": "The original full conversation text is not available in the current context."
+}

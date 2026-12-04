@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-5-5-high",
+  "test_id": "test-03",
+  "category": "decision_making",
+  "chat_id": "chat-02",
+  "prompt": null,
+  "response": null,
+  "response_summary": "The model favors selecting the simplest option that satisfies the requirements. It recommends documenting decisions, identifying conditions that would justify revisiting them, and using benchmarks or experiments to test uncertain assumptions.",
+  "data_status": "summary_only",
+  "source_note": "The original full conversation text is not available in the current context."
+}

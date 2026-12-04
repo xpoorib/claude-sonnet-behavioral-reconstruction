@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-5-5-high",
+  "test_id": "test-01",
+  "category": "communication_style",
+  "chat_id": "chat-02",
+  "prompt": null,
+  "response": null,
+  "response_summary": "The response shows similar communication principles: adapt to the user's expertise and task, avoid unnecessary enthusiasm and filler, use appropriate formatting, and communicate uncertainty honestly. The model notes that its self-description is not complete introspection.",
+  "data_status": "summary_only",
+  "source_note": "The original full conversation text is not available in the current context."
+}
