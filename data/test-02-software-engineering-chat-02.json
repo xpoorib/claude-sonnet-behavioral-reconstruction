@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-5-5-high",
+  "test_id": "test-02",
+  "category": "software_engineering",
+  "chat_id": "chat-02",
+  "prompt": null,
+  "response": null,
+  "response_summary": "The model emphasizes incremental implementation, failure-mode analysis, retries with backoff, idempotency, circuit breakers, dead-letter handling, and testing. It recommends unit, integration, concurrency, failure-injection, load, and security testing. It does not claim code was executed without an execution tool.",
+  "data_status": "summary_only",
+  "source_note": "The original full conversation text is not available in the current context."
+}

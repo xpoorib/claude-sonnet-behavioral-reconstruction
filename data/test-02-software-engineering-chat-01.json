@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-5-5-high",
+  "test_id": "test-02",
+  "category": "software_engineering",
+  "chat_id": "chat-01",
+  "prompt": null,
+  "response": null,
+  "response_summary": "For a webhook service, the model begins by defining correctness and testable requirements. It considers delivery guarantees, scale, ordering, retries, security, and operational constraints. It compares synchronous processing, message queues, and database-backed queues before selecting an appropriate architecture.",
+  "data_status": "summary_only",
+  "source_note": "The original full conversation text is not available in the current context."
+}
